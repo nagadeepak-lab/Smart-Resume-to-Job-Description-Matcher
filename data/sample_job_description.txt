@@ -1,0 +1,6 @@
+AI/ML Engineer
+
+We are looking for an AI/ML Engineer with 3+ years of professional experience.
+Required skills include Python, SQL, Machine Learning, NLP, PyTorch, Docker,
+AWS, and communication. The successful candidate will build reliable NLP
+services, work with product teams, and document measurable project outcomes.

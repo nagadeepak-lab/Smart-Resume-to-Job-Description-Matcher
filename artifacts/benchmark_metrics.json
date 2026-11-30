@@ -1,0 +1,47 @@
+{
+  "dataset_size": 15,
+  "tfidf": {
+    "accuracy": 0.6667,
+    "macro_f1": 0.5556,
+    "pearson_r": 0.8792,
+    "confusion_matrix": [
+      [
+        5,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        5
+      ]
+    ]
+  },
+  "sentence_transformer": {
+    "accuracy": 0.6667,
+    "macro_f1": 0.5556,
+    "pearson_r": 0.9388,
+    "confusion_matrix": [
+      [
+        5,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        5
+      ]
+    ]
+  }
+}

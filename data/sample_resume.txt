@@ -1,0 +1,18 @@
+Jordan Taylor
+jordan.taylor@example.com | +1 (202) 555-0147
+
+Professional Summary
+AI/ML Engineer with 2 years of experience building NLP applications and data
+pipelines. Skilled in Python, SQL, Machine Learning, NLP, PyTorch, FastAPI, and Git.
+
+Work Experience
+AI/ML Engineer | Northstar Analytics | 2024–Present
+- Built a text classification service using Python and PyTorch.
+- Reduced manual document review time by 30% through an automated NLP workflow.
+- Partnered with product and engineering teams to deploy services on Azure.
+
+Education
+B.Tech in Computer Science
+
+Projects
+Resume Insights: developed a FastAPI service that extracts skills from documents.

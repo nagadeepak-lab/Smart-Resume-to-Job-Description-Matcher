@@ -1,0 +1,25 @@
+:root {
+  color-scheme: light;
+  --resume-ink: #172554;
+  --resume-muted: #475569;
+  --resume-accent: #2563eb;
+}
+
+body {
+  color: var(--resume-ink);
+}
+
+h1,
+h2,
+h3 {
+  color: var(--resume-ink);
+  letter-spacing: -0.02em;
+}
+
+p {
+  line-height: 1.55;
+}
+
+code {
+  color: var(--resume-accent);
+}
